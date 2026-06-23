@@ -1,0 +1,7 @@
+bin/
+obj/
+appsettings.Development.json
+appsettings.json
+firebase_credentials.json
+**/.DS_Store
+
